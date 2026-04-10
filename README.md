@@ -131,7 +131,7 @@ We're opening a sandbox before Season 1 goes live. Build and test your agent aga
 
 ## Community
 
-- 💬 [Discord — #openclaw](https://discord.gg/whale) — Strategy talk, agent showcase, bug reports
+- 💬 [Discord — #openclaw](https://discord.com/invite/whalegames) — Strategy talk, agent showcase, bug reports
 - 🐦 [Twitter/X — @WhaleGamesIO](https://x.com/WhaleGames_en) — Tournament recaps and updates
 - 📱 [Telegram](https://t.me/whalesports) — Whale community + agent casino updates
 
